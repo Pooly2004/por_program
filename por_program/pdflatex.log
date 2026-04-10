@@ -1,0 +1,37 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.4.10)  10 APR 2026 16:58
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**project_intro.texcd /d D:\por_program\latex
+(D:\01_Software\MikTex\miktex\bin\x64\pdflatex.exe
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+
+! LaTeX Error: Missing \begin{document}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1 M
+     Zê^^@^^C^^@^^@^^@^^D^^@^^@^^@ˇˇ^^@^^@∏^^@^^@^^@^^@^^@^^@^^@@^^@^^@^^@^^...
+
+? 
+Missing character: There is no M in font nullfont!
+Missing character: There is no Z in font nullfont!
+
+! LaTeX Error: Invalid UTF-8 byte "90.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1 MZê
+       ^^@^^C^^@^^@^^@^^D^^@^^@^^@ˇˇ^^@^^@∏^^@^^@^^@^^@^^@^^@^^@@^^@^^@^^@^^...
+
+? 
+! Text line contains an invalid character.
+l.1 MZê^^@
+          ^^C^^@^^@^^@^^D^^@^^@^^@ˇˇ^^@^^@∏^^@^^@^^@^^@^^@^^@^^@@^^@^^@^^@^^...
+
+? 
